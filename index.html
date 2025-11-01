@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF--8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sổ Thu Chi: Quản lý chi tiêu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              'brand': '#4338CA', // Indigo 700
+              'brand-light': '#6366F1', // Indigo 500
+              'primary': '#4FD1C5', // mint green
+              'secondary': '#63B3ED', // sky blue
+              'base-100': '#FFFFFF',
+              'base-200': '#F3F4F6', // gray 100
+              'base-300': '#E5E7EB', // gray 200
+              'text-primary': '#111827', // gray 900
+              'text-secondary': '#6B7280', // gray 500
+              'danger': '#EF4444', // red 500
+              'success': '#22C55E', // green 500
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+      html, body {
+        height: 100%;
+        overflow: hidden; /* Prevent scrolling on the body */
+        overscroll-behavior-y: contain; /* Disable pull-to-refresh */
+      }
+      #root, #root > div {
+        height: 100%;
+      }
+      @keyframes shake {
+        0%, 100% { transform: translateX(0); }
+        25% { transform: translateX(-10px); }
+        75% { transform: translateX(10px); }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.3.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-base-200 dark:bg-gray-900 font-sans">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
